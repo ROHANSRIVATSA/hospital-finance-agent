@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Data: never committed, rebuilt from the CMS downloads
+data/raw/
+data/cache/
+*.duckdb
+*.duckdb.wal
+
+# Run traces stay local; summaries are committed deliberately
+results/runs/*/traces/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
